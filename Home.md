@@ -12,6 +12,4 @@ Things I Like:
 * I believe the support is 100% U.S. based. If it’s not, it’s impossible to tell from the standpoint of a native English speaker.
 * You can choose between a server in the U.S. or Europe, which is a great feature if you’re in SEO.
 * My Uptime Test: 99.91%
-````````
-By using [Stablehost coupon](http://sharehostingcoupon.com/hosting-coupons/stablehost-coupons) you can save 40% on your billing when buy any hosting plan from Stablehost
-[Get Stablehost coupon codes](http://sharehostingcoupon.com/hosting-coupons/stablehost-coupons/stable-host-off-40-all-hosting-plans.html) off 40%
+[Stablehost coupon](http://sharehostingcoupon.com/hosting-coupons/stablehost-coupons)
